@@ -1,0 +1,38 @@
+# Python
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+
+myvenv/
+venv/
+.env
+
+# Streamlit
+
+.streamlit/
+
+# VS Code
+
+.vscode/
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# FAISS (Optional)
+
+# vector_store/
+
+# Python Cache
+
+.pytest_cache/
+.mypy_cache/
